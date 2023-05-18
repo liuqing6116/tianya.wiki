@@ -9,7 +9,42 @@
 * 不使用老账号，要注册新账号认证的（不推荐新号，近期通过率很低，新号要放置5天以上再来认证），尽量补全所有的个人资料再提交认证，也可以fork几个[仓库]再提交。
 
 ![](https://githubstu.com/wp-content/uploads/2023/04/1680497938-51f6d0aad1414bc.gif)
+* 如遇到错误信息请先翻到第二页查看错误自查
 
+* 安全性声明：本系统绝不记录您的密码信息，仅保存您的用户名用于和激活码绑定。其他账号内信息本系统坚决不会获取！违法的事情我们绝对不做！
+
+* 另外，本系统[开发]人员是有某头部大厂工作经验的高级开发工程师，安全标准均达大厂商用标准。
+
+* 详细步骤
+* 1.如图所示修改Name（姓名拼音或者假名都可以），必须是姓名，中文名英文名都行但不可以随便几个字母，并补全补全所有用户资料，包括Name, Bio, Company, Location等，内容随意，可以和[student]相关。
+
+* 2023年4月可用 GitHub Copilot学生包认证教程（无需学生身份或学生证） GitHub学生包插图1
+
+* 2.新注册账号的到这一步可以停止了，先放置72小时再来吧，72小时内的账号是无法认证的。打开自助认证网页[https://auth.githubstu.com](https://githubstu.com/go?_=4e215ff237aHR0cHM6Ly9hdXRoLmdpdGh1YnN0dS5jb20%3D)，在AuthorizationKey中输入购买的授权码以获得认证资格，点击Authorize进入下一步。
+
+* 2023年4月可用 GitHub Copilot学生包认证教程（无需学生身份或学生证） GitHub学生包插图2
+
+* 3.新注册账号的到这一步可以停止了，先放置72小时再来吧，72小时内的账号是无法认证的。User Session获取，打开https://github.com/，先登陆您要认证的账号，f12进入[开发者]模式，按照下图所示找到cookies中的user_session。（Safari浏览器获取user_session请看文档最后）
+
+* 2023年4月可用 GitHub Copilot学生包认证教程（无需学生身份或学生证） GitHub学生包插图3
+
+* 4.Username处填写第一步在个人资料中填写的您的姓名拼音或假名（必须一致）
+
+* 2023年4月可用 GitHub Copilot学生包认证教程（无需学生身份或学生证） GitHub学生包插图4
+
+* 5.根据喜好选择一个大学，点击Launch开始认证。下方会显示认证进度条，请耐心等待大约2-5分钟，期间不要刷新网页，如果是用手机认证，请不要将浏览器切换到后台。
+
+* 6.当页面弹出如下提示，学生包即成功认证到您的账户。如出现error提示，请看下面的错误自查。
+
+* 2023年4月可用 GitHub Copilot学生包认证教程（无需学生身份或学生证） GitHub学生包插图5
+
+
+*  检查是否认证成功
+* 打开https://education.github.com/并登录GitHub账号。
+
+* 2023年4月可用 GitHub Copilot学生包认证教程（无需学生身份或学生证） GitHub学生包插图6
+
+* 若显示如上，有Welcome to GitHub Global Campus字样，即认证成功。
 ### GitHub Copilot 键盘快捷键
 接受内联代码建议 Tab
 关闭内联代码建议 Esc
