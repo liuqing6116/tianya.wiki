@@ -23,7 +23,7 @@
 * 2.新注册账号的到这一步可以停止了，先放置72小时再来吧，72小时内的账号是无法认证的。打开自助认证网页[https://auth.githubstu.com]，在AuthorizationKey中输入购买的授权码以获得认证资格，点击Authorize进入下一步。
 ![](https://githubstu.com/wp-content/uploads/2023/04/1680497939-7b1c6463385308f.gif)
 
-* 3.新注册账号的到这一步可以停止了，先放置72小时再来吧，72小时内的账号是无法认证的。User Session获取，打开https://github.com/，先登陆您要认证的账号，f12进入开发者模式，按照下图所示找到cookies中的user_session。（Safari浏览器获取user_session请看文档最后）
+* 3.新注册账号的到这一步可以停止了，先放置72小时再来吧，72小时内的账号是无法认证的。User Session获取，打开[https://github.com/](https://github.com/)，先登陆您要认证的账号，f12进入开发者模式，按照下图所示找到cookies中的user_session。（Safari浏览器获取user_session请看文档最后）
 * ![](https://cdn.afengblog.com/wp-content/images/2023/03/20230323090258266.jpeg)
 
 * 4.Username处填写第一步在个人资料中填写的您的姓名拼音或假名（必须一致）
