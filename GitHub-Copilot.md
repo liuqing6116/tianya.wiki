@@ -20,7 +20,7 @@
 
 * 2023年4月可用 GitHub Copilot学生包认证教程（无需学生身份或学生证） GitHub学生包插图1
 
-* 2.新注册账号的到这一步可以停止了，先放置72小时再来吧，72小时内的账号是无法认证的。打开自助认证网页[https://auth.githubstu.com](https://githubstu.com/go?_=4e215ff237aHR0cHM6Ly9hdXRoLmdpdGh1YnN0dS5jb20%3D)，在AuthorizationKey中输入购买的授权码以获得认证资格，点击Authorize进入下一步。
+* 2.新注册账号的到这一步可以停止了，先放置72小时再来吧，72小时内的账号是无法认证的。打开自助认证网页[https://auth.githubstu.com]，在AuthorizationKey中输入购买的授权码以获得认证资格，点击Authorize进入下一步。
 
 * 2023年4月可用 GitHub Copilot学生包认证教程（无需学生身份或学生证） GitHub学生包插图2
 
