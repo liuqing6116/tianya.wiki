@@ -23,22 +23,20 @@
 * 2.新注册账号的到这一步可以停止了，先放置72小时再来吧，72小时内的账号是无法认证的。打开自助认证网页[https://auth.githubstu.com]，在AuthorizationKey中输入购买的授权码以获得认证资格，点击Authorize进入下一步。
 ![](https://githubstu.com/wp-content/uploads/2023/04/1680497939-7b1c6463385308f.gif)
 
-![](https://cdn.afengblog.com/wp-content/images/2023/03/20230323090258266.jpeg)
-
 * 3.新注册账号的到这一步可以停止了，先放置72小时再来吧，72小时内的账号是无法认证的。User Session获取，打开https://github.com/，先登陆您要认证的账号，f12进入开发者模式，按照下图所示找到cookies中的user_session。（Safari浏览器获取user_session请看文档最后）
-![](https://cdn.afengblog.com/wp-content/images/2023/03/20230323090258266.jpeg)
+* ![](https://cdn.afengblog.com/wp-content/images/2023/03/20230323090258266.jpeg)
 
 * 4.Username处填写第一步在个人资料中填写的您的姓名拼音或假名（必须一致）
-![](https://githubstu.com/wp-content/uploads/2023/04/1680497950-0f3def8075548e6.jpeg)
+* ![](https://githubstu.com/wp-content/uploads/2023/04/1680497950-0f3def8075548e6.jpeg)
 
 * 5.根据喜好选择一个大学，点击Launch开始认证。下方会显示认证进度条，请耐心等待大约2-5分钟，期间不要刷新网页，如果是用手机认证，请不要将浏览器切换到后台。
 
 * 6.当页面弹出如下提示，学生包即成功认证到您的账户。如出现error提示，请看下面的错误自查。
-![](https://githubstu.com/wp-content/uploads/2023/04/1680497951-d340f00af5c078b.gif)
+* ![](https://githubstu.com/wp-content/uploads/2023/04/1680497951-d340f00af5c078b.gif)
 
 *  检查是否认证成功
 * 打开[https://education.github.com/](https://education.github.com/)并登录GitHub账号。
-![](https://githubstu.com/wp-content/uploads/2023/04/1680497951-f2dad1d64e71a90.jpeg)
+* ![](https://githubstu.com/wp-content/uploads/2023/04/1680497951-f2dad1d64e71a90.jpeg)
 
 * 若显示如上，有Welcome to GitHub Global Campus字样，即认证成功。
 
